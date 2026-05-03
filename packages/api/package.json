@@ -22,7 +22,7 @@
     "build": "run-s build:*"
   },
   "dependencies": {
-    "gogoanime-api": "github:riimuru/gogoanime",
+    "gogoanime-api": "github:Khael404/gogoanime-api#b7d6b5e14411adc591189bbe3adfa98b918fa6ff",
     "graphql": "^16.5.0",
     "graphql-request": "^4.3.0",
     "graphql-tag": "^2.12.6"

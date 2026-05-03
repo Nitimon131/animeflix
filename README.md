@@ -58,8 +58,8 @@
   <a href="https://graphql.com/">
     <img src="https://img.shields.io/github/package-json/dependency-version/chirag-droid/animeflix/graphql?filename=frontend/package.json&color=8080f2&labelColor=1a1c1e&logoColor=4b32c3&style=flat-square&logo=graphql">
   </a>
-  <a href="https://github.com/riimuru/gogoanime/">
-    <img src="https://img.shields.io/badge/riimuru/gogoanime-333.svg?style=flat-square">
+  <a href="https://github.com/Khael404/gogoanime-api/">
+    <img src="https://img.shields.io/badge/Khael404/gogoanime--api-333.svg?style=flat-square">
   </a>
   <a href="https://anilist.co">
     <img src="https://img.shields.io/badge/AnList-222435.svg?logo=anilist&style=flat-square">
@@ -71,7 +71,7 @@
 
 AniList and Kitsu are the underlying public free API's that are used for fetching the data about animes.
 
-[riimuru/gogoanime-api](https://github.com/riimuru/gogoanime-api) is used for interacting with GogoAnime and scrape video soures.
+[Khael404/gogoanime-api](https://github.com/Khael404/gogoanime-api) is used for interacting with GogoAnime and scrape video soures.
 
 Also thanks to these open source libraries Next.js, tailwindCSS, redux-toolkit, graphql etc.
 
